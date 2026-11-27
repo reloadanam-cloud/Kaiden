@@ -57,7 +57,7 @@ getgenv().VO_CONFIG = {
         "Normal Ant",
         "Normal Mouse"
     },
-    PrioritizePetPenTypes = {"Egg"},  -- "Egg", "Normal", "Neon" (empty = all)
+    PrioritizePetPenTypes = {"Normal"},  -- "Egg", "Normal", "Neon" (empty = all)
 
     -- === PET RELEASER ===
     PetReleaser = true,
