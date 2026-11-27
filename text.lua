@@ -78,7 +78,8 @@ getgenv().VO_CONFIG = {
         "Donkey",
         "Poodle",
         "Ant",
-        "Mouse"
+        "Mouse",
+		"Thunderfisher"
     },       -- Whitelist: names to release (empty = all)
     ExcludeReleasePets = {}, -- Blacklist: base names or prefixed like ReleasePets ("Neon Dog", "Normal Cat", "Mega FG X")
     ReleaseTypes = {"Neon"},      -- "Mega", "Neon", "Normal" (empty = all)
