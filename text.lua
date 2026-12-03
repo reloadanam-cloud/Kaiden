@@ -140,7 +140,10 @@ getgenv().VO_CONFIG = {
         "AmeliaXiaZhenyu802",
 		"AuroraTanHaoran253",
         "NabilaCooper310",
-        "LiviaAurelia761"
+        "LiviaAurelia761",
+		"AdrianHeYichen800",
+		"AndrewWangXiaoyu669",
+		"TobiasShenQinglan485"
 	},
 	
     TradeItemList = {
