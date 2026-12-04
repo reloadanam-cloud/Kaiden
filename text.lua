@@ -116,16 +116,16 @@ getgenv().VO_CONFIG = {
 
     -- === BUY PETS ===
     BuyPets = true,
-    BuyPetName = {"Crystal Egg", "Skelicorn", "Fairytale Egg"},  -- Loops in order, buys all of first pet then moves to next
+    BuyPetName = {"Crystal Egg", "Fairytale Egg"},  -- Loops in order, buys all of first pet then moves to next
 
     -- === STAR REWARDS SHOP ===
     BuyStarRewards = true,
     StarRewardBuyList = {"Gemstone Egg"},
 
     -- === BOXES ===
-    BuyBoxes = false,
-    BoxName = {"Box Name"},   -- Boxes to buy when BuyBoxes is true
-    OpenBoxes = {"Box Name"}, -- Box names to open from inventory
+    BuyBoxes = true,
+    BoxName = {"2D Kitty"},   -- Boxes to buy when BuyBoxes is true
+    OpenBoxes = {"2D Kitty"}, -- Box names to open from inventory
 
     -- === LURE ===
     BaitName = "Cyclone Sponge Bait", -- "Storm Chip Cookie Bait" or "Cyclone Sponge Bait"
@@ -147,7 +147,7 @@ getgenv().VO_CONFIG = {
 	},
 	
     TradeItemList = {
-        pets = {"Crystal Egg", "Haetyphoon", "Velocirooster", "Dango Penguins", "Sushi Penguin", "Admin Abuse Egg", "Three Blind Mice", "Neon_FG Thunderfisher", "Neon_FG Electric Hornet"}
+        pets = {"Crystal Egg", "Haetyphoon", "Velocirooster", "Dango Penguins", "Sushi Penguin", "Admin Abuse Egg", "Three Blind Mice", "Neon_FG Electric Hornet", "Gemstone Egg", "2D Kitty"}
     }, -- Per category: { pets = {"Dog","Neon Cat"}, food = {}, toys = {}, ... } ? use "ALL" in a category to allow that whole category (pets still gated by TradePetType for bare names)
     TradePetType = {"ALL"},       -- Only applies to pets: "ALL", "Mega", "Neon", "Regular", "Neon_FG", "Regular_FG" ? not used for food/toys/etc.; inline prefixes on pet strings (e.g. "Mega Dog") bypass this
 
